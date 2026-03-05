@@ -1,0 +1,3 @@
+Write a HTML, CSS code to create a button and while hovering the button should be Stretched.
+
+(hint: use padding property to change the size of button.)
